@@ -44,3 +44,5 @@ Especially welcome: results from Asian CIC HIGH B1103-500-1049A Build 44 and rel
 - Verified reversibility and independent testing before considering deployment.
 
 **No ready-to-install package exists in this repository.** See [evidence](evidence.md) for public source references and [contributing](../CONTRIBUTING.md) for collaboration expectations.
+
+**Follow-up: [Stage 238 — standalone display interface verification](stage-238-display-contract.md)**.
