@@ -1,0 +1,12 @@
+*.img
+*.bin
+*.0pa
+*.0pb
+*.0da
+*.key
+*.crt
+*.pem
+*.zip
+*.log
+__pycache__/
+private/
