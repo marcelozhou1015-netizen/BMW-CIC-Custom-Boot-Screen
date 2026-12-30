@@ -8,6 +8,8 @@ Community research into a custom static welcome image on the **original BMW E-se
 
 ## Current status
 
+**[Research progress and roadmap (through stage 237)](docs/roadmap.md)** · [中文阶段报告](docs/roadmap.zh-CN.md)
+
 **Not an installer. No permanent replacement of the original first BMW splash has been demonstrated by this project.** Our prototype displayed a custom 1280×480 image temporarily on an original CIC and returned to the OEM interface; persistent startup and seamless handover remain open.
 
 We distinguish three goals:
