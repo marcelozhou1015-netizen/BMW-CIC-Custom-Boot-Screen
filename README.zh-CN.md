@@ -4,6 +4,8 @@
 
 ![V11 虎年限定设计图（仅预览）](assets/v11-preview.png)
 
+**[阶段性研究报告及协作路线（第237阶段）](docs/roadmap.zh-CN.md)** · [English roadmap](docs/roadmap.md)
+
 **当前没有完成永久替换第一张 BMW 开机图，也没有提供可刷写包。** 我们已在实车上临时显示 1280×480 自定义图并正常返回原厂菜单；冷启动持久化与无缝衔接仍待验证。
 
 研究对象：E92 M3，亚洲版 CIC HIGH，QNX 6.3.2，HmiMain B1103-500-1049A Build 44，显示 1280×480，DSP 镜像长度 2363004 字节。
